@@ -1,0 +1,939 @@
+{
+  "name": "WF_6 Message Scheduler",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "minutes",
+              "minutesInterval": 15
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.3,
+      "position": [
+        -6752,
+        112
+      ],
+      "id": "c83e982e-20d5-4d29-88a5-582b8354c623",
+      "name": "Schedule Trigger1"
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "1MHMnUw7KpP5gAqyFx-HmGcoR4xpXXxJCGD1FLiWseYs",
+          "mode": "list",
+          "cachedResultName": " Official  Marble Factories Detials",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1MHMnUw7KpP5gAqyFx-HmGcoR4xpXXxJCGD1FLiWseYs/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1643969921,
+          "mode": "list",
+          "cachedResultName": "Configuration Module",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1MHMnUw7KpP5gAqyFx-HmGcoR4xpXXxJCGD1FLiWseYs/edit#gid=1643969921"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -6528,
+        112
+      ],
+      "id": "25e3f07a-a191-4c5e-84ed-ec3bf239b5bf",
+      "name": "Google Sheets (Read Config)1",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "aaPzvRnAITZqBSvX",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "1MHMnUw7KpP5gAqyFx-HmGcoR4xpXXxJCGD1FLiWseYs",
+          "mode": "list",
+          "cachedResultName": " Official  Marble Factories Detials",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1MHMnUw7KpP5gAqyFx-HmGcoR4xpXXxJCGD1FLiWseYs/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1956618426,
+          "mode": "list",
+          "cachedResultName": "Messaging Log",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1MHMnUw7KpP5gAqyFx-HmGcoR4xpXXxJCGD1FLiWseYs/edit#gid=1956618426"
+        },
+        "filtersUI": {
+          "values": []
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -6304,
+        112
+      ],
+      "id": "2bd16ff2-1d86-4145-8a9f-215e123252cb",
+      "name": "Google Sheets (Lookup History)1",
+      "alwaysOutputData": true,
+      "executeOnce": true,
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "aaPzvRnAITZqBSvX",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "1MHMnUw7KpP5gAqyFx-HmGcoR4xpXXxJCGD1FLiWseYs",
+          "mode": "list",
+          "cachedResultName": " Official  Marble Factories Detials",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1MHMnUw7KpP5gAqyFx-HmGcoR4xpXXxJCGD1FLiWseYs/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1676405747,
+          "mode": "list",
+          "cachedResultName": "call_outcomes",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1MHMnUw7KpP5gAqyFx-HmGcoR4xpXXxJCGD1FLiWseYs/edit#gid=1676405747"
+        },
+        "filtersUI": {
+          "values": []
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -6080,
+        112
+      ],
+      "id": "86fb6c3a-8426-44d1-a582-73a781e8884d",
+      "name": "Google Sheets (Lookup Intern Contact)1",
+      "alwaysOutputData": true,
+      "executeOnce": true,
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "aaPzvRnAITZqBSvX",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "1MHMnUw7KpP5gAqyFx-HmGcoR4xpXXxJCGD1FLiWseYs",
+          "mode": "list",
+          "cachedResultName": " Official  Marble Factories Detials",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1MHMnUw7KpP5gAqyFx-HmGcoR4xpXXxJCGD1FLiWseYs/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Master_leads",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1MHMnUw7KpP5gAqyFx-HmGcoR4xpXXxJCGD1FLiWseYs/edit#gid=0"
+        },
+        "filtersUI": {
+          "values": [
+            {
+              "lookupColumn": "status",
+              "lookupValue": "Assigned"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -5856,
+        112
+      ],
+      "id": "2c025edb-4d7e-4e72-be34-f340e872ff2d",
+      "name": "Google Sheets (Read Active Leads)1",
+      "executeOnce": true,
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "aaPzvRnAITZqBSvX",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// Get lead data directly from the input stream\nconst lead = { ...$input.first().json };\n\n// Read ALL rows from Intern Contact sheet (call_outcomes)\nlet interns = [];\ntry {\n  interns = $items(\"Google Sheets (Lookup Intern Contact)1\");\n} catch (e) {\n  interns = [];\n}\n\n// Match the correct intern case-insensitively\nconst assignedToName = String(lead.assigned_to).trim().toLowerCase();\nconst matchedIntern = interns.find(i => \n  i.json && \n  i.json[\"Intern name\"] && \n  String(i.json[\"Intern name\"]).trim().toLowerCase() === assignedToName\n);\n\nconst internContact = matchedIntern ? matchedIntern.json : {};\n\nlead.intern_whatsapp = internContact.PhoneNumbers || '923000000000';\nlead.intern_email    = internContact.Email || '';\n\n// Read ALL rows from Messaging Log\nlet history = [];\ntry {\n  history = $items(\"Google Sheets (Lookup History)1\");\n} catch (e) {\n  history = [];\n}\n\n// Read dynamic wait periods from Configuration Module sheet\nlet waitPeriodMsg2 = 3; // Default fallback\nlet waitPeriodMsg3 = 4; // Default fallback\ntry {\n  const configRow = $node[\"Google Sheets (Read Config)1\"].json || {};\n  waitPeriodMsg2 = parseInt(configRow.wait_period_msg2_days) || 3;\n  waitPeriodMsg3 = parseInt(configRow.wait_period_msg3_days) || 4;\n} catch (e) {\n  // If config read fails, default to spec standards (3 and 4 days)\n}\n\n// Filter to only this lead's rows\nconst currentLeadId = String(lead.title).trim().toLowerCase();\n\nconst validLogs = history.filter(h =>\n  h.json &&\n  h.json.message_id &&\n  String(h.json.lead_id).trim().toLowerCase() === currentLeadId\n);\n\nconst sentMessageNumbers = [...new Set(\n  validLogs.map(h => parseInt(h.json.message_number)).filter(n => !isNaN(n))\n)];\n\nconst highestSent = sentMessageNumbers.length > 0 ? Math.max(...sentMessageNumbers) : 0;\n\nlead.next_message_number = 4;\nlead.escalate_action = 'none';\n\nif (highestSent === 0) {\n  lead.next_message_number = 1;\n\n} else if (highestSent === 1) {\n  const logsForMsg1 = validLogs.filter(h => parseInt(h.json.message_number) === 1);\n  logsForMsg1.sort((a, b) => new Date(b.json.sent_at) - new Date(a.json.sent_at));\n  const lastMsg1 = logsForMsg1[0].json;\n  \n  const diffDays = Math.floor((new Date() - new Date(lastMsg1.sent_at)) / (1000 * 60 * 60 * 24));\n  \n  if (diffDays >= waitPeriodMsg2) {\n    const isRead = lastMsg1.read_status && String(lastMsg1.read_status).toLowerCase() !== 'false' && String(lastMsg1.read_status).trim() !== '';\n    const hasReplied = lastMsg1.reply_status && String(lastMsg1.reply_status).toLowerCase() !== 'false' && String(lastMsg1.reply_status).trim() !== '';\n    \n    if (isRead && !hasReplied) {\n      lead.escalate_action = 'Read but no reply';\n    } else if (!isRead && !hasReplied) {\n      lead.next_message_number = 2;\n    }\n  }\n\n} else if (highestSent === 2) {\n  const logsForMsg2 = validLogs.filter(h => parseInt(h.json.message_number) === 2);\n  logsForMsg2.sort((a, b) => new Date(b.json.sent_at) - new Date(a.json.sent_at));\n  const lastMsg2 = logsForMsg2[0].json;\n  \n  const diffDays = Math.floor((new Date() - new Date(lastMsg2.sent_at)) / (1000 * 60 * 60 * 24));\n  \n  if (diffDays >= waitPeriodMsg3) {\n    const hasReplied = lastMsg2.reply_status && String(lastMsg2.reply_status).toLowerCase() !== 'false' && String(lastMsg2.reply_status).trim() !== '';\n    if (!hasReplied) {\n      lead.next_message_number = 3;\n    }\n  }\n\n} else if (highestSent === 3) {\n  const logsForMsg3 = validLogs.filter(h => parseInt(h.json.message_number) === 3);\n  logsForMsg3.sort((a, b) => new Date(b.json.sent_at) - new Date(a.json.sent_at));\n  const lastMsg3 = logsForMsg3[0].json;\n  \n  const diffDays = Math.floor((new Date() - new Date(lastMsg3.sent_at)) / (1000 * 60 * 60 * 24));\n  \n  if (diffDays >= 4) { // 4 days wait after final message\n    const hasReplied = lastMsg3.reply_status && String(lastMsg3.reply_status).toLowerCase() !== 'false' && String(lastMsg3.reply_status).trim() !== '';\n    if (!hasReplied) {\n      // Map directly to your teammate's \"Read but no reply\" branch to trigger the manual task\n      lead.escalate_action = 'Read but no reply'; \n    }\n  }\n}\n\nreturn [{ json: lead }];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -5408,
+        -192
+      ],
+      "id": "347a4e94-4469-4dc4-bb00-573ef8495cfa",
+      "name": "Code (Virtual Phonebook & Logic)1"
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 1
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.escalate_action !== 'none' ? 'escalate' : ($json.next_message_number < 4 ? 'send' : 'skip') }}",
+                    "rightValue": "send",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "id": "7696dfa3-71bc-4469-92f9-30c1706e7f93"
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 1
+                },
+                "conditions": [
+                  {
+                    "id": "de418d23-8dfb-4f38-83b2-e8b2beb16183",
+                    "leftValue": "={{ $json.escalate_action !== 'none' ? 'escalate' : ($json.next_message_number < 4 ? 'send' : 'skip') }}",
+                    "rightValue": "escalate",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals",
+                      "name": "filter.operator.equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 1
+                },
+                "conditions": [
+                  {
+                    "id": "d8633235-77af-4f58-a64f-2bcb75ce1833",
+                    "leftValue": "={{ $json.escalate_action !== 'none' ? 'escalate' : ($json.next_message_number < 4 ? 'send' : 'skip') }}",
+                    "rightValue": "skip",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals",
+                      "name": "filter.operator.equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              }
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3,
+      "position": [
+        -5184,
+        -208
+      ],
+      "id": "c53d2e18-b6e6-49d0-ab04-6e42dbb4f086",
+      "name": "Switch (Route Path)1"
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "1MHMnUw7KpP5gAqyFx-HmGcoR4xpXXxJCGD1FLiWseYs",
+          "mode": "list",
+          "cachedResultName": " Official  Marble Factories Detials",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1MHMnUw7KpP5gAqyFx-HmGcoR4xpXXxJCGD1FLiWseYs/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 547639688,
+          "mode": "list",
+          "cachedResultName": "Messaging Templates",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1MHMnUw7KpP5gAqyFx-HmGcoR4xpXXxJCGD1FLiWseYs/edit#gid=547639688"
+        },
+        "filtersUI": {
+          "values": [
+            {
+              "lookupColumn": "message_number",
+              "lookupValue": "={{ $('Code (Virtual Phonebook & Logic)1').first().json.next_message_number }}"
+            },
+            {
+              "lookupColumn": "channel",
+              "lookupValue": "WhatsApp"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -4960,
+        -288
+      ],
+      "id": "34c88883-b02d-43c0-956d-ddd5eaf60132",
+      "name": "Google Sheets (Read Msg Templates)1",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "aaPzvRnAITZqBSvX",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// Merge lead fields + parsed message body correctly.\nconst items = $input.all();\nconst processedItems = [];\n\nfor (const item of items) {\n  const data = { ...item.json };\n\n  // Get raw template body\n  let messageBody = data.body || \"No template body found\";\n\n  // Pull original lead and logic data from upstream nodes\n  const originalLead    = $('Loop Over Items1').first().json;\n  const calculatedLogic = $('Code (Virtual Phonebook & Logic)1').first().json;\n\n  // Attach fields needed downstream so they travel with this item\n  data.title              = originalLead.title;\n  data.next_message_number = calculatedLogic.next_message_number;\n  data.intern_whatsapp    = calculatedLogic.intern_whatsapp;\n  data.intern_email       = calculatedLogic.intern_email;\n  data.recipient_phone    = originalLead.phone   || \"\";\n  data.recipient_email    = originalLead.Email   || \"\";\n  data.lead_location      = originalLead.Location || \"your city\";\n\n  // Replace template placeholders\n  messageBody = messageBody.replace(/{{lead_name}}/g, data.title       || \"Team\");\n  messageBody = messageBody.replace(/{{city}}/g,      data.lead_location);\n\n  data.parsed_message = messageBody;\n\n  processedItems.push({ json: data });\n}\n\nreturn processedItems;"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -4736,
+        -288
+      ],
+      "id": "1430ef33-2c9c-4d00-aae5-9e659f2b24dc",
+      "name": "Code (Template Parser)1"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "1MHMnUw7KpP5gAqyFx-HmGcoR4xpXXxJCGD1FLiWseYs",
+          "mode": "list",
+          "cachedResultName": " Official  Marble Factories Detials",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1MHMnUw7KpP5gAqyFx-HmGcoR4xpXXxJCGD1FLiWseYs/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1956618426,
+          "mode": "list",
+          "cachedResultName": "Messaging Log",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1MHMnUw7KpP5gAqyFx-HmGcoR4xpXXxJCGD1FLiWseYs/edit#gid=1956618426"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "message_id": "={{ String($now.toMillis()) + \"_\" + $json.title }}",
+            "lead_id": "={{ String($json.title) }}",
+            "message_number": "={{ $json.next_message_number }}",
+            "channel": "WhatsApp",
+            "template_id": "={{ $node[\"Google Sheets (Read Msg Templates)1\"].json.template_id }}",
+            "delivery_status": "Pending",
+            "messaging_status": "={{ $json.next_message_number === 1 ? 'New' : $json.next_message_number === 2 ? 'Follow-Up 1' : 'Follow-Up 2' }}",
+            "sent_at": "={{ $now }}",
+            "recipient_phone": "={{ $json.recipient_phone }}",
+            "recipient_email": "={{ $json.recipient_email }}",
+            "message_body": "={{ $json.parsed_message }}",
+            "retry_count": "0"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "message_id",
+              "displayName": "message_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "lead_id",
+              "displayName": "lead_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "message_number",
+              "displayName": "message_number",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "channel",
+              "displayName": "channel",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "template_id",
+              "displayName": "template_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "messaging_status",
+              "displayName": "messaging_status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "delivery_status",
+              "displayName": "delivery_status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "read_status",
+              "displayName": "read_status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "reply_status",
+              "displayName": "reply_status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "reply_text",
+              "displayName": "reply_text",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "retry_count",
+              "displayName": "retry_count",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "sent_at",
+              "displayName": "sent_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "updated_at",
+              "displayName": "updated_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "recipient_phone",
+              "displayName": "recipient_phone",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "recipient_email",
+              "displayName": "recipient_email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "message_body",
+              "displayName": "message_body",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -4512,
+        -288
+      ],
+      "id": "a1ecba6c-c4a0-46df-9402-33cb135dfbd3",
+      "name": "Append Queue1",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "aaPzvRnAITZqBSvX",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "workflowId": {
+          "__rl": true,
+          "value": "IjAXV40aWU9vudpL",
+          "mode": "list",
+          "cachedResultUrl": "/workflow/IjAXV40aWU9vudpL",
+          "cachedResultName": "WF 6.5 Message Delivery Engine"
+        },
+        "workflowInputs": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "message_id": "={{ $json.message_id }}",
+            "lead_id": "={{ $json.lead_id }}",
+            "channel": "={{ $json.channel }}",
+            "recipient_phone": "={{ $json.recipient_phone }}",
+            "recipient_email": "={{ $json.recipient_email }}",
+            "message_body": "={{ $json.message_body }}",
+            "message_number": "={{ $json.message_number }}",
+            "template_id": "={{ $json.template_id }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "message_id",
+              "displayName": "message_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false,
+              "removed": false
+            },
+            {
+              "id": "lead_id",
+              "displayName": "lead_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false,
+              "removed": false
+            },
+            {
+              "id": "channel",
+              "displayName": "channel",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false,
+              "removed": false
+            },
+            {
+              "id": "recipient_phone",
+              "displayName": "recipient_phone",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false,
+              "removed": false
+            },
+            {
+              "id": "recipient_email",
+              "displayName": "recipient_email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false,
+              "removed": false
+            },
+            {
+              "id": "message_body",
+              "displayName": "message_body",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false,
+              "removed": false
+            },
+            {
+              "id": "message_number",
+              "displayName": "message_number",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false,
+              "removed": false
+            },
+            {
+              "id": "template_id",
+              "displayName": "template_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": true
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.executeWorkflow",
+      "typeVersion": 1.3,
+      "position": [
+        -4288,
+        -112
+      ],
+      "id": "353e436f-a40d-4df2-96e3-d656d68a5bca",
+      "name": "Execute WF 6.5 (Message Delivery Engine)1",
+      "disabled": true
+    },
+    {
+      "parameters": {
+        "workflowId": {
+          "__rl": true,
+          "value": "w8bwsaSG8lR8Pzx3",
+          "mode": "list",
+          "cachedResultUrl": "/workflow/w8bwsaSG8lR8Pzx3",
+          "cachedResultName": "WF9 — Decision Engine 22"
+        },
+        "workflowInputs": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "outcome": "={{ $json.escalate_action }}",
+            "triggering_event": "wait_period_elapsed",
+            "source_workflow": "WF6",
+            "Lead_id": "={{ $json.title }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Lead_id",
+              "displayName": "Lead_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "outcome",
+              "displayName": "outcome",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "triggering_event",
+              "displayName": "triggering_event",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "reply_text",
+              "displayName": "reply_text",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "source_workflow",
+              "displayName": "source_workflow",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": true
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.executeWorkflow",
+      "typeVersion": 1.3,
+      "position": [
+        -4960,
+        -96
+      ],
+      "id": "126ff00c-ebd7-4783-9597-db1008f4841d",
+      "name": "Execute WF9 (Decision Engine)1",
+      "executeOnce": true
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        -5632,
+        112
+      ],
+      "id": "b3eafa69-33ac-44ac-91f6-81a7008b7025",
+      "name": "Loop Over Items1"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Schedule Trigger1": {
+      "main": [
+        [
+          {
+            "node": "Google Sheets (Read Config)1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Sheets (Read Config)1": {
+      "main": [
+        [
+          {
+            "node": "Google Sheets (Lookup History)1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Sheets (Lookup History)1": {
+      "main": [
+        [
+          {
+            "node": "Google Sheets (Lookup Intern Contact)1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Sheets (Lookup Intern Contact)1": {
+      "main": [
+        [
+          {
+            "node": "Google Sheets (Read Active Leads)1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Sheets (Read Active Leads)1": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code (Virtual Phonebook & Logic)1": {
+      "main": [
+        [
+          {
+            "node": "Switch (Route Path)1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Switch (Route Path)1": {
+      "main": [
+        [
+          {
+            "node": "Google Sheets (Read Msg Templates)1",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Execute WF9 (Decision Engine)1",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Loop Over Items1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Sheets (Read Msg Templates)1": {
+      "main": [
+        [
+          {
+            "node": "Code (Template Parser)1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code (Template Parser)1": {
+      "main": [
+        [
+          {
+            "node": "Append Queue1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Append Queue1": {
+      "main": [
+        [
+          {
+            "node": "Execute WF 6.5 (Message Delivery Engine)1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Execute WF 6.5 (Message Delivery Engine)1": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Execute WF9 (Decision Engine)1": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Loop Over Items1": {
+      "main": [
+        [],
+        [
+          {
+            "node": "Code (Virtual Phonebook & Logic)1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": false
+  },
+  "versionId": "95eae6dd-0a30-4c08-9201-2e696004cc08",
+  "meta": {
+    "instanceId": "7b306457276a81e33e9c2d7bd74063f36caaef0e7cf8611eee8b3332bb2dd71e"
+  },
+  "nodeGroups": [],
+  "id": "NgzD78LPxr8VZJ0q",
+  "tags": []
+}
